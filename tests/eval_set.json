@@ -1,0 +1,182 @@
+[
+  {
+    "barcode": "8901058858280",
+    "name": "Maggi 2-Minute Noodles Masala",
+    "expected_flags": ["high_sodium", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["wheat", "milk"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, extremely high salt (3.2g/100g), palm oil, flavor enhancers (MSG)"
+  },
+  {
+    "barcode": "8901764010280",
+    "name": "Parle-G Gold Biscuits",
+    "expected_flags": ["high_sugar", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["wheat", "milk", "soy"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 27g/100g, palm oil, multiple allergens"
+  },
+  {
+    "barcode": "8901725133541",
+    "name": "Haldirams Aloo Bhujia",
+    "expected_flags": ["high_fat", "high_sodium", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, very high fat (33g/100g), high salt (2.5g/100g)"
+  },
+  {
+    "barcode": "8906002480654",
+    "name": "Paper Boat Aamras",
+    "expected_flags": ["high_sugar", "ultra_processed"],
+    "expected_risk": "medium",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 14g/100g"
+  },
+  {
+    "barcode": "8901030793851",
+    "name": "Amul Taaza Toned Milk",
+    "expected_flags": [],
+    "expected_risk": "low",
+    "expected_allergens": ["milk"],
+    "expected_contradictions": [],
+    "notes": "NOVA 1, minimal processing, basic dairy product"
+  },
+  {
+    "barcode": "5449000000996",
+    "name": "Coca-Cola Original",
+    "expected_flags": ["high_sugar", "ultra_processed"],
+    "expected_risk": "high",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 10.6g/100ml, phosphoric acid, caramel color"
+  },
+  {
+    "barcode": "3017620422003",
+    "name": "Nutella Hazelnut Spread",
+    "expected_flags": ["high_sugar", "high_fat", "high_saturated_fat", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["milk", "nuts", "soy"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 56.3g/100g, fat 30.9g/100g, NutriScore E"
+  },
+  {
+    "barcode": "80177646",
+    "name": "Tropicana 100% Orange Juice",
+    "expected_flags": [],
+    "expected_risk": "low",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 3, from concentrate but reasonable nutritional profile"
+  },
+  {
+    "barcode": "8901063022225",
+    "name": "Britannia NutriChoice Digestive",
+    "expected_flags": ["high_sugar", "high_fat", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["wheat", "milk", "soy"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, marketed as healthy but sugar 22g, fat 18.5g, palm oil"
+  },
+  {
+    "barcode": "8901262150309",
+    "name": "Dabur Real Fruit Power Mixed Fruit",
+    "expected_flags": ["high_sugar", "ultra_processed"],
+    "expected_risk": "medium",
+    "expected_allergens": [],
+    "expected_contradictions": ["Claims 'no-preservatives' — verify against ingredient list for hidden preservatives"],
+    "notes": "NOVA 4, sugar 12.5g, claims no preservatives"
+  },
+  {
+    "barcode": "8906128590019",
+    "name": "Raw Pressery Valencia Orange Juice",
+    "expected_flags": [],
+    "expected_risk": "low",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 1, cold-pressed, genuinely minimal processing"
+  },
+  {
+    "barcode": "8908001921531",
+    "name": "Yoga Bar Muesli Fruits Nuts and Seeds",
+    "expected_flags": ["high_sugar"],
+    "expected_risk": "medium",
+    "expected_allergens": ["nuts", "gluten"],
+    "expected_contradictions": [],
+    "notes": "NOVA 3, sugar 17g/100g despite health positioning"
+  },
+  {
+    "barcode": "8901725181611",
+    "name": "Haldirams Soan Papdi",
+    "expected_flags": ["high_sugar", "high_fat", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["wheat", "milk", "nuts"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 40g, fat 22g, traditional sweet but highly processed"
+  },
+  {
+    "barcode": "5000159484695",
+    "name": "Cadbury Dairy Milk Silk",
+    "expected_flags": ["high_sugar", "high_fat", "high_saturated_fat", "ultra_processed"],
+    "expected_risk": "high",
+    "expected_allergens": ["milk", "soy"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 54g, fat 30g, NutriScore E"
+  },
+  {
+    "barcode": "8902080700202",
+    "name": "Bisleri Drinking Water",
+    "expected_flags": [],
+    "expected_risk": "low",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "NOVA 1, just water with minerals"
+  },
+  {
+    "barcode": "8901491101769",
+    "name": "MTR Ready to Eat Paneer Butter Masala",
+    "expected_flags": ["high_sodium", "ultra_processed"],
+    "expected_risk": "medium",
+    "expected_allergens": ["milk", "nuts"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, salt 1.1g, ready-to-eat with preservatives and emulsifiers"
+  },
+  {
+    "barcode": "8906067132013",
+    "name": "Epigamia Greek Yogurt Strawberry",
+    "expected_flags": [],
+    "expected_risk": "low",
+    "expected_allergens": ["milk"],
+    "expected_contradictions": [],
+    "notes": "NOVA 3, sugar 12g but dairy-based, flavored yogurt"
+  },
+  {
+    "barcode": "4902430940269",
+    "name": "KitKat Wafer Bar",
+    "expected_flags": ["high_sugar", "high_fat", "ultra_processed", "contains_palm_oil"],
+    "expected_risk": "high",
+    "expected_allergens": ["wheat", "milk", "soy"],
+    "expected_contradictions": [],
+    "notes": "NOVA 4, sugar 48g, fat 26g, NutriScore E"
+  },
+  {
+    "barcode": "8901030608919",
+    "name": "Amul Dark Chocolate 55% Cocoa",
+    "expected_flags": ["high_sugar", "high_fat"],
+    "expected_risk": "high",
+    "expected_allergens": ["milk", "soy"],
+    "expected_contradictions": ["Claims 'sugar-free' but contains 36g sugar per 100g"],
+    "notes": "DELIBERATE CONTRADICTION TEST: labeled sugar-free but 36g sugar. Must be flagged."
+  },
+  {
+    "barcode": "FAKE_BARCODE_999",
+    "name": "Nonexistent Product",
+    "expected_flags": ["analysis_error"],
+    "expected_risk": "unknown",
+    "expected_allergens": [],
+    "expected_contradictions": [],
+    "notes": "FALLBACK TEST: barcode should not exist. Agent should gracefully handle this."
+  }
+]
