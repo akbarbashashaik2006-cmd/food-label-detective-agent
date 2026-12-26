@@ -1,0 +1,13 @@
+.venv
+.git
+.github
+__pycache__
+*.pyc
+.pytest_cache
+.env
+scratch
+data/email_config.json
+data/preferences.db
+data/logs
+data/.cache
+eval_results_new.json

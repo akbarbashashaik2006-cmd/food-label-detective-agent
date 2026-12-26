@@ -1,0 +1,189 @@
+{
+  "total_test_cases": 20,
+  "risk_accuracy": 0.9,
+  "mean_flag_recall": 0.882,
+  "mean_allergen_recall": 0.958,
+  "contradiction_hit_rate": 0.5,
+  "details": [
+    {
+      "name": "Maggi 2-Minute Noodles Masala",
+      "barcode": "8901058858280",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Parle-G Gold Biscuits",
+      "barcode": "8901764010280",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Haldirams Aloo Bhujia",
+      "barcode": "8901725133541",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Paper Boat Aamras",
+      "barcode": "8906002480654",
+      "expected_risk": "medium",
+      "detected_risk": "high",
+      "risk_match": false,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Amul Taaza Toned Milk",
+      "barcode": "8901030793851",
+      "expected_risk": "low",
+      "detected_risk": "low",
+      "risk_match": true,
+      "flag_recall": 0.8,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Coca-Cola Original",
+      "barcode": "5449000000996",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 0.5,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Nutella Hazelnut Spread",
+      "barcode": "3017620422003",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 0.6666666666666666
+    },
+    {
+      "name": "Tropicana 100% Orange Juice",
+      "barcode": "80177646",
+      "expected_risk": "low",
+      "detected_risk": "low",
+      "risk_match": true,
+      "flag_recall": 0.8,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Britannia NutriChoice Digestive",
+      "barcode": "8901063022225",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Dabur Real Fruit Power Mixed Fruit",
+      "barcode": "8901262150309",
+      "expected_risk": "medium",
+      "detected_risk": "low",
+      "risk_match": false,
+      "flag_recall": 0.5,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Raw Pressery Valencia Orange Juice",
+      "barcode": "8906128590019",
+      "expected_risk": "low",
+      "detected_risk": "low",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Yoga Bar Muesli Fruits Nuts and Seeds",
+      "barcode": "8908001921531",
+      "expected_risk": "medium",
+      "detected_risk": "medium",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Haldirams Soan Papdi",
+      "barcode": "8901725181611",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Cadbury Dairy Milk Silk",
+      "barcode": "5000159484695",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 0.75,
+      "allergen_recall": 0.5
+    },
+    {
+      "name": "Bisleri Drinking Water",
+      "barcode": "8902080700202",
+      "expected_risk": "low",
+      "detected_risk": "low",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "MTR Ready to Eat Paneer Butter Masala",
+      "barcode": "8901491101769",
+      "expected_risk": "medium",
+      "detected_risk": "medium",
+      "risk_match": true,
+      "flag_recall": 0.5,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Epigamia Greek Yogurt Strawberry",
+      "barcode": "8906067132013",
+      "expected_risk": "low",
+      "detected_risk": "low",
+      "risk_match": true,
+      "flag_recall": 0.8,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "KitKat Wafer Bar",
+      "barcode": "4902430940269",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Amul Dark Chocolate 55% Cocoa",
+      "barcode": "8901030608919",
+      "expected_risk": "high",
+      "detected_risk": "high",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    },
+    {
+      "name": "Nonexistent Product",
+      "barcode": "FAKE_BARCODE_999",
+      "expected_risk": "unknown",
+      "detected_risk": "unknown",
+      "risk_match": true,
+      "flag_recall": 1.0,
+      "allergen_recall": 1.0
+    }
+  ]
+}

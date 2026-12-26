@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets — never commit these
+.env
+data/email_config.json
+
+# Local user data & generated files
+data/preferences.db
+data/logs/
+data/.cache/
+scratch/
+eval_results_new.json
