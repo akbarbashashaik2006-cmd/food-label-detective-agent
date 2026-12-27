@@ -10,6 +10,21 @@ thresholds, flags ultra-processing, palm oil and allergens, runs a **lie-detecto
 Everything runs on **free and open tools**: Open Food Facts, Ollama (local AI), OpenCV, EasyOCR / OCR.space,
 Streamlit and Google Fonts.
 
+## 🎬 Watch the demo (1:04)
+
+[![Play the demo video](docs/images/demo.jpg)](https://akbarbashashaik2006-cmd.github.io/?demo=food)
+
+### Know what is really inside your food
+
+Enter a barcode and get a clear score out of 100, with the reason for every lost point. It checks each product against
+your allergies and compares two products line by line.
+
+- A **0-100** health score where every point is explained
+- About **100** additives explained in plain English
+- Allergy warnings for each family profile
+
+**[▶ Play the video](https://akbarbashashaik2006-cmd.github.io/?demo=food)** · *Narrated by an AI voice (ElevenLabs).*
+
 ---
 
 ## ✨ Features
